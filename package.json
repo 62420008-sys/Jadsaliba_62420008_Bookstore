@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "screenshots": "npm run build && playwright install chromium && node scripts/capture.mjs"
   },
   "dependencies": {
     "react": "18.3.1",
@@ -15,6 +16,7 @@
   },
   "devDependencies": {
     "vite": "^6.3.5",
-    "@vitejs/plugin-react": "^4.4.1"
+    "@vitejs/plugin-react": "^4.4.1",
+    "playwright": "^1.51.1"
   }
 }

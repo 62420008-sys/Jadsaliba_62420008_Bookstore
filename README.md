@@ -38,16 +38,30 @@ src/
   pages/HomePage.jsx, BooksPage.jsx, BookDetailsPage.jsx
         AboutPage.jsx, ContactPage.jsx, CartPage.jsx
   App.jsx, App.css, main.jsx, config.js
-public/covers/   Original SVG illustrations
+public/covers/   Original SVG fallback illustrations
 ```
 
 ## Screenshots
 
-Capture fresh screenshots after running this updated version locally.
+Run `npm install` and `npm run screenshots` to build, smoke-test and capture the actual application. The PNG files are not included yet because the preparation environment could not download dependencies. Review them and commit them before submission.
+
+| Desktop views | More views |
+| --- | --- |
+| [Home](screenshots/home.png) | [Books - page 2](screenshots/books-page-2.png) |
+| [Books](screenshots/books.png) | [Cart](screenshots/cart.png) |
+| [Book details](screenshots/details.png) | [About](screenshots/about.png) |
+| [Contact](screenshots/contact.png) | [Mobile](screenshots/mobile.png) |
+
+See [screenshot instructions](screenshots/README.md). Once captured, the following gallery displays the real UI:
+
+![Home page](screenshots/home.png)
+![Books catalog](screenshots/books.png)
+![Book details](screenshots/details.png)
+![Mobile catalog](screenshots/mobile.png)
 
 ## Git and deployment
 
-Start a repository after extraction if you do not already have one. Make genuine commits as you modify and test the project. Create a repository in your own GitHub account and follow its instructions to push. On Vercel or Netlify, import the repository, use the Vite framework, build command `npm run build`, output folder `dist`. Hash-based routes also work on static GitHub Pages with a Vite build. No repository or live deployment is created by this archive.
+The archive includes local Git history for the supplied snapshot and actual assisted changes, attributed to ChatGPT rather than the student. See `git log --oneline`. Create a repository in your own GitHub account and push it after reviewing the project and committing your own verification changes. Import the repository on Vercel; `vercel.json` specifies the build settings. No remote repository or live deployment has been created. See [submission instructions](docs/SUBMISSION.md).
 
 ## Credits and scope
 
