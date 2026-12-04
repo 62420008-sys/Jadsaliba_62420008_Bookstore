@@ -1,0 +1,8 @@
+import React,{useState} from 'react';
+import {Link,useParams} from 'react-router-dom';
+import {books,coverUrl,money, localCoverUrl } from '../data/Books.js';
+export default function BookDetailsPage({addBook,cart}){
+  const {id}=useParams(); const book=books.find(b=>b.id===Number(id)); const [addedId,setAddedId]=useState(null);
+  if(!book)return <section className="container page empty"><h1>Book not found</h1><Link className="button" to="/books">Browse books</Link></section>;
+  return <section className="container page"><Link className="text-link" to="/books">← Back to books</Link><div className="detail-grid"><div className="detail-cover"><img src={coverUrl(book)} onError={e => { e.currentTarget.onerror = null; if (e.currentTarget.getAttribute("src") !== localCoverUrl(book)) e.currentTarget.src = localCoverUrl(book); }} alt={`Illustrated cover of ${book.title}`}/></div><div className="detail-copy"><p className="eyebrow">{book.genre} / BOOK DETAILS</p><h1>{book.title}</h1><p className="lead">by {book.author}</p><h2>About the book</h2><p>{book.description}</p><p className="stock-label">{book.stock} copies in stock · {Math.max(0,book.stock-(cart[book.id]||0))} available to add</p><div className="purchase-panel"><p className="detail-price">{money(book.price)}</p><button className="button" disabled={(cart[book.id]||0)>=book.stock} onClick={()=>{addBook(book.id);setAddedId(book.id);}}>{(cart[book.id]||0)>=book.stock ? "Stock limit reached" : "Add to cart +"}</button></div>{addedId===book.id&&<p className="notice" role="status">Added to cart. <Link to="/cart">View cart →</Link></p>}<p className="muted">Book cover · Sample price</p></div></div></section>;
+}

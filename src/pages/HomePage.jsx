@@ -1,0 +1,10 @@
+import React from 'react';
+import {Link} from 'react-router-dom';
+import {books,coverUrl, localCoverUrl } from '../data/Books.js';
+import BookCard from '../components/BookCard.jsx';
+import {store} from '../config.js';
+export default function HomePage(){return <>
+  <section className="container hero"><div className="hero-copy"><p className="eyebrow">THE READING ROOM / EST. 2026</p><h1>{store.headline}</h1><p>{store.subline}</p><Link className="button hero-button" to="/books">Explore the collection <span aria-hidden="true">→</span></Link><div className="hero-note"><span>12 handpicked titles</span><span>•</span><span>3 collections to explore</span></div></div><div className="hero-art" aria-hidden="true"><div className="hero-frame"/><img className="hero-book one" src={coverUrl(books[0])} onError={e => { if (e.currentTarget.getAttribute("src") !== localCoverUrl(books[0])) e.currentTarget.src = localCoverUrl(books[0]); }} alt=""/><img className="hero-book two" src={coverUrl(books[3])} onError={e => { if (e.currentTarget.getAttribute("src") !== localCoverUrl(books[3])) e.currentTarget.src = localCoverUrl(books[3]); }} alt=""/><img className="hero-book three" src={coverUrl(books[2])} onError={e => { if (e.currentTarget.getAttribute("src") !== localCoverUrl(books[2])) e.currentTarget.src = localCoverUrl(books[2]); }} alt=""/><span className="hero-stamp">THE OAK &amp; INK<br/>COLLECTION</span></div></section>
+  <section className="container section"><div className="section-head"><div><p className="eyebrow">EDITOR’S PICKS</p><h2>From our bookshelf.</h2></div><Link className="text-link" to="/books">See all books →</Link></div><div className="book-grid">{books.slice(0,4).map(book=><BookCard key={book.id} book={book}/>)}</div></section>
+  <section className="container section promise"><div><h3>✦ Find your next favorite</h3><p>Explore a curated selection of stories.</p></div><div><h3>✦ Shop at your pace</h3><p>Search, browse and build your reading list.</p></div><div><h3>✦ A simple experience</h3><p>Made for readers on every screen.</p></div></section>
+</>}
