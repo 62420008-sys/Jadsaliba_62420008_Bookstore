@@ -1,0 +1,148 @@
+[
+  {
+    "page": "home",
+    "images": [
+      {
+        "source": "https://covers.openlibrary.org/b/isbn/9780785110712-L.jpg?default=false",
+        "loaded": true
+      },
+      {
+        "source": "http://127.0.0.1:4179/covers/cover04.svg",
+        "loaded": true
+      },
+      {
+        "source": "https://covers.openlibrary.org/b/isbn/9780785156598-L.jpg?default=false",
+        "loaded": true
+      },
+      {
+        "source": "https://covers.openlibrary.org/b/isbn/9780785110712-L.jpg?default=false",
+        "loaded": true
+      },
+      {
+        "source": "https://covers.openlibrary.org/b/isbn/9780785122586-L.jpg?default=false",
+        "loaded": true
+      },
+      {
+        "source": "https://covers.openlibrary.org/b/isbn/9780785156598-L.jpg?default=false",
+        "loaded": true
+      },
+      {
+        "source": "http://127.0.0.1:4179/covers/cover04.svg",
+        "loaded": true
+      }
+    ]
+  },
+  {
+    "page": "books",
+    "images": [
+      {
+        "source": "https://covers.openlibrary.org/b/isbn/9780785110712-L.jpg?default=false",
+        "loaded": true
+      },
+      {
+        "source": "https://covers.openlibrary.org/b/isbn/9780785122586-L.jpg?default=false",
+        "loaded": true
+      },
+      {
+        "source": "https://covers.openlibrary.org/b/isbn/9780785156598-L.jpg?default=false",
+        "loaded": true
+      },
+      {
+        "source": "http://127.0.0.1:4179/covers/cover04.svg",
+        "loaded": true
+      },
+      {
+        "source": "https://covers.openlibrary.org/b/isbn/9780785143413-L.jpg?default=false",
+        "loaded": true
+      },
+      {
+        "source": "https://covers.openlibrary.org/b/isbn/9781302900533-L.jpg?default=false",
+        "loaded": true
+      }
+    ]
+  },
+  {
+    "page": "books-page-2",
+    "images": [
+      {
+        "source": "https://covers.openlibrary.org/b/isbn/9781401207526-L.jpg?default=false",
+        "loaded": true
+      },
+      {
+        "source": "http://127.0.0.1:4179/covers/cover08.svg",
+        "loaded": true
+      },
+      {
+        "source": "https://covers.openlibrary.org/b/isbn/1401202527-L.jpg?default=false",
+        "loaded": true
+      },
+      {
+        "source": "https://covers.openlibrary.org/b/isbn/9781582406725-L.jpg?default=false",
+        "loaded": true
+      },
+      {
+        "source": "https://covers.openlibrary.org/b/isbn/9781620100004-L.jpg?default=false",
+        "loaded": true
+      },
+      {
+        "source": "https://covers.openlibrary.org/b/isbn/9781593070946-L.jpg?default=false",
+        "loaded": true
+      }
+    ]
+  },
+  {
+    "page": "details",
+    "images": [
+      {
+        "source": "https://covers.openlibrary.org/b/isbn/9780785110712-L.jpg?default=false",
+        "loaded": true
+      }
+    ]
+  },
+  {
+    "page": "cart",
+    "images": [
+      {
+        "source": "https://covers.openlibrary.org/b/isbn/9780785110712-L.jpg?default=false",
+        "loaded": true
+      }
+    ]
+  },
+  {
+    "page": "about",
+    "images": []
+  },
+  {
+    "page": "contact",
+    "images": []
+  },
+  {
+    "page": "mobile",
+    "images": [
+      {
+        "source": "https://covers.openlibrary.org/b/isbn/9780785110712-L.jpg?default=false",
+        "loaded": true
+      },
+      {
+        "source": "https://covers.openlibrary.org/b/isbn/9780785122586-L.jpg?default=false",
+        "loaded": true
+      },
+      {
+        "source": "https://covers.openlibrary.org/b/isbn/9780785156598-L.jpg?default=false",
+        "loaded": true
+      },
+      {
+        "source": "http://127.0.0.1:4179/covers/cover04.svg",
+        "loaded": true
+      },
+      {
+        "source": "https://covers.openlibrary.org/b/isbn/9780785143413-L.jpg?default=false",
+        "loaded": true
+      },
+      {
+        "source": "https://covers.openlibrary.org/b/isbn/9781302900533-L.jpg?default=false",
+        "loaded": true
+      }
+    ]
+  }
+]
