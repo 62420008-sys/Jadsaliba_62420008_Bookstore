@@ -1,11 +1,35 @@
-# Contribution statement - to be completed and confirmed by the student
+Contribution Statement
 
-Project: Oak & Ink - Online Bookstore | CSCI426 Phase 1
-Student: Jad Saliba (62420008; inferred from supplied project filename, confirm before submission)
+Project: Oak & Ink – Online Bookstore
+Course: CSCI426 – Advanced Web Programming
+Phase: Phase 1
+Student: Jad Saliba
+Student ID: 62420008
+Project Type: Individual Project
 
-- My actual implementation, design and testing contributions: [describe your work]
-- Other group member, if any, and their actual contributions: [name and tasks, or state individual project]
-- AI assistance: ChatGPT assisted with code/catalog revisions, documentation, report drafting, screenshot automation, and deployment configuration. Review this statement and expand it to reflect your actual use.
-- Final verification and submission performed by: [complete after actual testing]
+Student Contributions
 
-I confirm this accurately describes the project's contributions and complies with the course rules: [student confirmation/date]
+Project concept and design decisions.
+
+Selection of book categories, prices and stock quantities.
+
+Local project setup and execution.
+
+GitHub repository creation and source code management.
+
+Website deployment using Vercel.
+
+Execution of automated browser tests and screenshot generation.
+
+AI Assistance
+
+ChatGPT was used to assist with source code modifications, catalog updates, documentation, report preparation, screenshot automation, deployment configuration and troubleshooting.
+
+Project Links
+
+GitHub: https://github.com/62420008-sys/Jadsaliba_62420008_Bookstore
+
+Live Website: https://jadsaliba-62420008-bookstore.vercel.app/
+
+Student: Jad Saliba
+Date: December 5, 2026
